@@ -15,7 +15,7 @@ Most businesses don't have a software problem. They have a disconnected-systems 
 ## Open source
 
 - [ChurchCRM](https://github.com/ChurchCRM/CRM/pull/13647) — fixed Canadian draft receipts repeating the display letterhead on later pages. Merged.
-- [Monica](https://github.com/monicahq/monica/pull/8324) — removed an N+1 query on the locations page (26 → 2 queries for 25 locations). Open.
+- [Monica](https://github.com/monicahq/monica/pull/8324) — removed an N+1 query on the locations page (26 → 2 queries for 25 locations). Merged.
 - [MaryUI](https://github.com/robsontenorio/mary/pull/1132) — fixed the expandable-table chevron not rotating when a row expands. Open.
 
 ## Stack
